@@ -481,6 +481,37 @@ Domain: Telecommunications
 
 Language: Python
 
+## Author - Tushar Sharma
+
+Welcome to my portfolio project repository.
+
+This project is part of my Data Analytics portfolio and reflects my passion for transforming raw data into meaningful insights that support informed decision-making. Through my projects, I focus on solving real-world business problems by analyzing data, identifying trends, and presenting actionable insights.
+
+Each project is designed to strengthen my analytical thinking, problem-solving abilities, and technical skills while working with practical business scenarios. I enjoy exploring datasets, understanding the story behind the data, and converting complex information into clear and valuable business insights.
+
+To achieve this, I utilize industry-relevant tools and technologies, including:
+
+- Microsoft Excel
+- Power BI
+- Tableau
+- SQL
+- Python
+
+My goal is to continuously improve my expertise in data analytics, business intelligence, data cleaning, data exploration, dashboard development, reporting, and data visualization while building projects that demonstrate both technical proficiency and business understanding.
+
+
+This portfolio represents my ongoing learning journey and commitment to becoming a skilled Data Analyst. Every project contributes to expanding my knowledge, refining my analytical approach, and gaining hands-on experience with real-world data.
+
+### Connect With Me
+
+📧 **Email:** tusharsharma.officially@gmail.com
+🔗 **LinkedIn:** www.linkedin.com/in/heistushar
+
+I am always open to connecting with fellow data professionals, recruiters, hiring managers, and analytics enthusiasts. Whether you would like to discuss a project, share feedback, exchange ideas, or explore collaboration opportunities, I would be happy to connect.
+
+Thank you for taking the time to review my work. I appreciate your interest and look forward to connecting with professionals who share a passion for data, analytics, and continuous learning.
+
+
 
 
 
