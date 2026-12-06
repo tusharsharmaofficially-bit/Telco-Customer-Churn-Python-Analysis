@@ -331,23 +331,15 @@ To examine customer churn across different subscribed services and identify serv
 
 #### Services Analyzed:
 
-PhoneService
-
-MultipleLines
-
-InternetService
-
-OnlineSecurity
-
-OnlineBackup
-
-DeviceProtection
-
-TechSupport
-
-StreamingTV
-
-StreamingMovies
+* PhoneService
+* MultipleLines
+* InternetService
+* OnlineSecurity
+* OnlineBackup
+* DeviceProtection
+* TechSupport
+* StreamingTV
+* StreamingMovies
 
 Python Code:
 ```
@@ -432,7 +424,7 @@ After performing Exploratory Data Analysis, the following important observations
 9. Payment Method: Electronic Check users show a higher number of churned customers compared to other payment methods.
 10. Additional Services: Different service categories demonstrate varying churn patterns, providing further opportunities to investigate customer behavior.
 
-## Final Conclusion
+## Conclusion
 
 The Telco Customer Churn Analysis project helped me understand customer behavior and identify important factors associated with customer churn using Exploratory Data Analysis techniques in Python.
 
@@ -443,6 +435,21 @@ Customers with shorter tenure and month-to-month contracts demonstrated notable 
 Based on these observations, the company should focus on improving the initial customer experience, strengthening technical support, offering valuable additional services, and investigating customer concerns related to different internet services and payment methods.
 
 Overall, this project demonstrates how Exploratory Data Analysis can help transform raw customer data into meaningful business insights and support better customer retention strategies.
+
+## Skills Demonstrated
+
+Through this project, I practiced and demonstrated the following skills:
+
+* Python Programming
+* Data Cleaning and Preprocessing
+* Exploratory Data Analysis (EDA)
+* Data Manipulation Using Pandas
+* Numerical Analysis Using NumPy
+* Data Visualization
+* Statistical Analysis
+* Data Interpretation
+* Business Insight Generation
+* Customer Churn Analysis
 
 ## How to Run This Project
 
