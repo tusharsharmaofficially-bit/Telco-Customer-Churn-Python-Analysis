@@ -58,7 +58,7 @@ Seaborn : Statistical data visualization.
 Before performing Exploratory Data Analysis, I examined and prepared the dataset for analysis.
 The following data cleaning steps were performed:
 
-#### Loading the Dataset
+### Loading the Dataset
 Imported the required Python libraries and loaded the CSV dataset using Pandas.
 ```
 import pandas as pd
@@ -69,14 +69,14 @@ import seaborn as sns
 df = pd.read_csv('Telco-Customer-Churn.csv')
 ```
 
-#### Understanding Dataset Information
+### Understanding Dataset Information
 
 Used df.info() to examine the dataset structure, column names, number of records, non-null values, and data types.
 ```
 df.info()
 ```
 
-#### Handling Blank Values and Converting Data Types
+### Handling Blank Values and Converting Data Types
 
 The TotalCharges column was initially stored as a string data type. Blank string values were replaced with zero, and the column was converted into float format.
 ```
@@ -84,7 +84,7 @@ df["TotalCharges"] = df["TotalCharges"].replace(" ", "0")
 df["TotalCharges"] = df["TotalCharges"].astype("float")
 ```
 
-#### Checking Missing Values
+### Checking Missing Values
 
 Checked the total number of missing values present in the dataset.
 ```
@@ -92,14 +92,14 @@ df.isnull().sum().sum()
 ```
 Result: 0 missing values.
 
-#### Generating Descriptive Statistics
+### Generating Descriptive Statistics
 
 Used the describe() function to generate statistical summaries of numerical columns.
 ```
 df.describe()
 ```
 
-#### Checking Duplicate Records
+### Checking Duplicate Records
 
 Checked whether any customer IDs were duplicated.
 ```
@@ -107,7 +107,7 @@ df["customerID"].duplicated().sum()
 ```
 Result: 0 duplicate customer IDs.
 
-#### Converting SeniorCitizen Values
+### Converting SeniorCitizen Values
 
 Converted numerical values in the SeniorCitizen column into understandable categorical values.
 1 = Yes
