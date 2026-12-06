@@ -39,7 +39,7 @@ The data for this project is sourced from the Kaggle dataset:
 
 The following Python libraries were used in this project:
 
-Technology / Library : Purpose
+# Technology / Library : Purpose
 
 Python : Programming language used for analysis.
 
