@@ -41,12 +41,12 @@ The following Python libraries were used in this project:
 
 Technology / Library : Purpose
 
-Python : Programming language used for analysis
-Jupyter Notebook : Environment used to write and execute Python code
-Pandas : Data manipulation, cleaning, and analysis
-NumPy : Numerical operations
-Matplotlib : Data visualization
-Seaborn : Statistical data visualization
+Python : Programming language used for analysis.
+Jupyter Notebook : Environment used to write and execute Python code.
+Pandas : Data manipulation, cleaning, and analysis.
+NumPy : Numerical operations.
+Matplotlib : Data visualization.
+Seaborn : Statistical data visualization.
 
 
 
